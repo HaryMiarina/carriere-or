@@ -3,7 +3,7 @@
 <%@ page import="com.dao.CarriereDAO" %>
 <%@ page import="com.model.Carriere" %>
 
-<jsp:include page="includes/header.jsp" />
+<%@ include file="includes/header.jsp" %>
 
 <div class="container mt-4">
   <h3>Nouvelle extraction</h3>

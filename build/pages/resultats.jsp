@@ -4,7 +4,7 @@
 <%@ page import="com.dao.ResultatDAO" %>
 <%@ page import="com.model.ExtractionResult" %>
 
-<jsp:include page="includes/header.jsp" />
+<%@ include file="includes/header.jsp" %>
 
 <div class="container mt-4">
   <h3>Résultats des extractions</h3>

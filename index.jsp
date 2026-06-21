@@ -1,3 +1,3 @@
 <%
-    response.sendRedirect(request.getContextPath() + "/pages/");
+    response.sendRedirect("pages/");
 %>
