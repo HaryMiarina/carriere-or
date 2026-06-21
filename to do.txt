@@ -1,0 +1,67 @@
+ok projet gestion carriere d'or
+ok arranger les dossiers pour jsp
+arranger connection Oracle
+Base
+    Creer table 
+        ok carriere
+            id_carriere
+            nom_carriere
+            surface
+            id_unite (m2)
+            pourcentage_gold
+            pourcentage_cuivre
+            Insert (C1, 40 m2, 1,2%, 5%)
+            Insert (C2, 100 m2, 0,9%, 10%)
+            Insert (C3, 50 m2, 1,3%, 8%)
+        
+        ok unite
+            id_unite
+            valeur
+            date_creation current default
+            Insert(L/m2/T)
+            Insert(Ar)
+            Insert(L)
+            Insert(Ar/L)
+            Insert(Ar/m2)
+        
+        ok materiaux
+            id_materiaux
+            nom_materiaux(Ar)
+            prix_unitaire
+            id_unite
+            date_creation current
+            (gasoil, 4700 ,4)
+            (main d'oeuvre, 12000000,2)
+            (additif, 8000 ,4)
+
+        ok exploitation
+            id_exploitation
+            id_materiaux
+            depense_materiaux
+            id_unite
+            date_creation current default
+            Insert (1,30,1)
+            Insert (2, 1200000,5)
+            Insert (3, 19,1)
+        
+        extraction
+            id_extraction
+            date_creation
+            id_carriere
+            valeur_extract(T)
+            valeur_gold(g)
+            valeur_cuivre(g)
+            cout_totale_exploitation(Ar)
+Fonction
+integration code
+    java
+Interface
+    Creer tableau pour afficher les carrieres
+            clique sur chaques cases du tableau
+                afficher un modale pour 
+                    nom_carriere
+                    surface(id_unite)(m2)(modifiable et se change a la base)
+                    pourcentage_cuivre(modifiable et se change a la base)
+                    pourcentage_gold(modifiable et se change a la base)
+    Entrer de l'extraction
+    Affichage des resutltats des valeurs venant de la base
